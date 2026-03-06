@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">prefinalexamape</string>
+    <string name="email">\@labliape</string>
+    <string name="next_icon">next_icon</string>
+    <string name="chat_icon">chat_icon</string>
+    <string name="wallet">Wallet</string>
+    <string name="savings">Savings</string>
+    <string name="cards">Cards</string>
+    <string name="credit">Credit</string>
+    <string name="loan">Loan</string>
+    <string name="show_my_qr">Show my QR</string>
+    <string name="wallet_balance">Wallet Balance</string>
+    <string name="p_20_000_00">P 20,000.00</string>
+    <string name="cash_in">Cash In</string>
+    <string name="send">Send</string>
+    <string name="bank_transfer">Bank Transfer</string>
+    <string name="raffle_promo">Raffle Promo</string>
+    <string name="crypto">Crypto</string>
+    <string name="refer_and_earn">Refer and Earn</string>
+    <string name="load">Load</string>
+    <string name="bills">Bills</string>
+    <string name="shopping">Shopping</string>
+    <string name="more">More</string>
+
+</resources>
